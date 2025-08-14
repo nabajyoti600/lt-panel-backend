@@ -1,0 +1,18 @@
+{
+  "name": "lt-panel-monitoring",
+  "version": "1.0.0",
+  "description": "LT Panel Monitoring Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "mongoose": "^6.0.0"
+  },
+  "engines": {
+    "node": "16.x"
+  }
+}
